@@ -5,6 +5,7 @@ on:
       - "dependabot/npm_and_yarn/tailwindcss-4.3.5"
     paths:
       - "package.json"
+      - ".github/workflows/lockfile-refresh.yml"
 permissions:
   contents: write
 jobs:
@@ -29,4 +30,6 @@ jobs:
             exit 0
           fi
           git commit -m "chore: refresh npm lockfile for Tailwind 4 PostCSS plugin"
-          git push
+          git fetch origin "$GITHUB_REF_NAME"
+          git rebase "origin/$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
