@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import { fileURLToPath } from 'node:url';
 
 export default defineConfig({
   plugins: [react()],
@@ -8,10 +9,7 @@ export default defineConfig({
     process.env.TECHSAVY_LOCAL_PREVIEW === '1'
       ? {
           alias: {
-            '@appdeploy/client': new URL(
-              './scripts/local-client.ts',
-              import.meta.url,
-            ).pathname,
+            '@appdeploy/client': fileURLToPath(new URL('./scripts/local-client.ts', import.meta.url)),
           },
         }
       : undefined,
