@@ -1906,3 +1906,6 @@ button,input,select,textarea{min-height:44px;max-width:100%}
 img,video{max-width:100%;height:auto}
 @media(max-width:680px){.wrap{width:calc(100% - 32px)}.hero{min-height:auto}.actions{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Form feedback and disabled-state refinements */
+:where(input,select,textarea)::placeholder{color:var(--muted);opacity:1}:where(button:disabled){opacity:.55;cursor:not-allowed}button:active{transform:translateY(1px)}
