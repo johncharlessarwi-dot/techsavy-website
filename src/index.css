@@ -1909,3 +1909,7 @@ img,video{max-width:100%;height:auto}
 
 /* Form feedback and disabled-state refinements */
 :where(input,select,textarea)::placeholder{color:var(--muted);opacity:1}:where(button:disabled){opacity:.55;cursor:not-allowed}button:active{transform:translateY(1px)}
+
+/* Typography hierarchy and resilient content sizing */
+:where(h1,h2,h3){text-wrap:balance}:where(p,li){text-wrap:pretty}:where(pre,code){overflow-wrap:anywhere;max-width:100%}
+
