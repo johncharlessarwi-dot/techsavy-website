@@ -10,6 +10,8 @@
 
 # TECHSAVY
 
+[![Proprietary License](https://img.shields.io/badge/license-Proprietary-red.svg)](LICENSE)
+
 **Live website:** https://techsavy-ot9z7a.v2.appdeploy.ai/
 
 **Administrator:** https://techsavy-ot9z7a.v2.appdeploy.ai/#admin
