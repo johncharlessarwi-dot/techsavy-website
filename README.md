@@ -88,3 +88,13 @@ No existing TECHSAVY Vercel project was found when work began. This app's backen
 AppDeploy reported ready on 4 November 2026, with no frontend, backend or network errors in its QA snapshot. This is not a claim that every acceptance workflow passed: owner-authenticated product management and email delivery still need verification. The catalog starts empty; the owner must add actual products and company contact details through Admin. Email credentials remain unconfigured.
 
 ---
+
+---
+
+## 🎉 Welcome 2027
+
+<p align="center">
+  <img src="https://cdn.pixabay.com/animation/2026/12/04/01/50/01-50-50-768_512.gif" alt="Animated Happy New Year 2027 celebration" width="280" />
+</p>
+
+<p align="center"><sub>2027 New Year animation by <a href="https://pixabay.com/gifs/new-year-happy-new-year-festivity-29499/">MissKaLem on Pixabay</a> · Pixabay Content License</sub></p>
