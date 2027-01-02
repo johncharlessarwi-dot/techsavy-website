@@ -881,7 +881,7 @@ export default function App() {
           </a>
         </div>
         <div className='footer-bottom'>
-          <span>© {new Date().getFullYear()} TECHSAVY</span>
+          <span>Happy New Year 2027 · © {new Date().getFullYear()} TECHSAVY</span>
           <div>
             <button onClick={() => setAnalytics('')}>
               Privacy preferences
